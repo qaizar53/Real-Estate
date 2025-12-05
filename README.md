@@ -1,0 +1,1 @@
+Developed a front-end real estate platform using React.js with property listings, search filters, and detailed property pages. Focused on creating an intuitive and responsive user interface for seamless browsing.
